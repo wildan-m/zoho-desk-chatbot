@@ -1,0 +1,18 @@
+{
+  "name": "conversational-registration-bot",
+  "version": "1.0.0",
+  "description": "Node.js chatbot: multi-step registration with document OCR and CRM sync",
+  "main": "src/webhook.js",
+  "scripts": {
+    "start": "node src/webhook.js",
+    "dev": "node --watch src/webhook.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
